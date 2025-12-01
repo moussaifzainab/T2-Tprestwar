@@ -45,4 +45,4 @@ L’application démarre sur le port défini dans `application.properties`.
 
 ## Dépôt GitHub
 
-[https://[github.com/moussaifzainab/T3-Tpdatares](https://github.com/moussaifzainab/T2-Tprestwar)
+https://github.com/moussaifzainab/T2-Tprestwar
